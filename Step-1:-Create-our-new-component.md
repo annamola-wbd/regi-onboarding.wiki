@@ -1,11 +1,3 @@
-## **Hands-On Challenge: Build the CNN User Account Zoo 🦁**
-
-Big news: CNN users want a zoo! Your mission is to create a component that lets them add animals to their zoo.
-
-add instructions for their local environment
-
-### **Step 1: Scaffold the Component**
-
 Run the generator script:
 
 (make sure you run this in `cnn-content-hub/app`)
