@@ -1,4 +1,4 @@
-**Goal**
+### **Goal**
 
 Create a `template.hbs` file that:
 
