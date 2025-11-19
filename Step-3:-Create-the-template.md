@@ -79,9 +79,9 @@ Here’s the expected structure (you can copy this, but read the explanations ca
 
 ---
 
-### **Checkpoint**
+### **✅ Checkpoint**
 
-✅ Add your template and refresh Kiln:
+Add your template and refresh Kiln:
 
 - You should see **CNN Zoo** as a heading.
 - Each selected animal should appear. 
