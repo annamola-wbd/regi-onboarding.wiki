@@ -6,7 +6,7 @@ This tutorial is your **guided tour of the monorepo and Clay CMS**, with a hands
 
 Tutorial Steps:
 * [Intro](https://github.com/annamola-wbd/regi-onboarding/wiki/Intro)
-* Step 1
+* [Step 1](https://github.com/annamola-wbd/regi-onboarding/wiki/Step-1:-Create-our-new-component)
 * Step 2
 * Step 3
 * Step 4
