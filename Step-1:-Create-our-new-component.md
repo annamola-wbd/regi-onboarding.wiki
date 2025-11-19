@@ -7,9 +7,9 @@ Run the generator script:
 
 (make sure you run this in `cnn-content-hub/app`)
 
-`npm run create-component`
-
-Show more lines
+```bash
+npm run create-component
+```
 
 You’ll be prompted for:
 
