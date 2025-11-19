@@ -1,3 +1,8 @@
+### **Goal**
+Create our new component
+
+---
+
 Run the generator script:
 
 (make sure you run this in `cnn-content-hub/app`)
