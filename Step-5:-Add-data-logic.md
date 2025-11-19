@@ -90,7 +90,7 @@ module.exports.save = (_uri, data) => {
 
 ---
 
-## ✅ **Checkpoint:**
+✅ **Checkpoint:**
 
 Before moving on, your file should:
 
