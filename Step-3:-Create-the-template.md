@@ -49,6 +49,8 @@ Here’s the expected structure (you can copy this, but read the explanations ca
 
 ### **Step 4: Understand the Pieces**
 
+[Handlebars Online Reference Guide](https://handlebarsjs.com/guide/)
+
 - **`data-uri="{{default _ref _self}}"`**
     - Ensures the component references its own URI for Amphora.
 - **`class="{{componentVariation}}"`**
