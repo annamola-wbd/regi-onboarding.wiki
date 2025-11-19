@@ -85,4 +85,4 @@ Here’s the expected structure (you can copy this, but read the explanations ca
 
 - You should see **CNN Zoo** as a heading.
 - Each selected animal should appear. 
-- We shouldn't be seeing any refined styling, that we'll cover in the next step.
+- We shouldn't be seeing any refined styling, that we'll cover that in an upcoming next step.
