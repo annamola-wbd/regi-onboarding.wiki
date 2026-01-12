@@ -1,8 +1,8 @@
 ## **Before We Begin**
 
-Clay is an open-source CMS created by New York Media, powering sites like New York Magazine, Vulture, The Cut, Grub Street, Slate, [Radio.com](http://radio.com/), and CNN. ✨
+Clay is an open-source CMS created by New York Media, powering sites like New York Magazine, Vulture, The Cut, Slate, and CNN. ✨
 
-- It’s a **WYSIWYG editor** built on Node.js.
+- It’s a **[WYSIWYG](https://en.wikipedia.org/wiki/WYSIWYG) editor** built on Node.js.
 - Core systems:
     - **Kiln**: The editing interface.
     - **Amphora**: The REST API.
@@ -19,7 +19,7 @@ Clay is a publishing platform for all kinds of content—homepages, section fron
 
 While **User Management** doesn’t typically handle publishing tasks day-to-day, understanding Clay’s structure is essential because our work integrates with it.
 
-As our name suggests, we focus on **user account experiences**—things like:
+As our name suggests, we focus on user account experiences like:
 
 - User settings
 - Logging in and registering accounts
@@ -65,7 +65,7 @@ Here’s what matters most for us:
     - we mainly work with only a couple layouts, this is not usually something we are creating often
     - for example we have, a `user-account-settings` layout
     - A **layout** is essentially the **page template** that defines the overall HTML structure and determines where components can be placed. Think of it as the skeleton of a webpage.
-        1. **Layout defines structure** → The template.hbs creates the HTML skeleton
+        1. **Layout defines structure** → The `template.hbs` creates the HTML skeleton
         2. **Schema defines rules** → What components can go where and how they behave
         3. **Components fill the zones** → Actual content components (like user-account-registration, header, footer) get inserted into the zones
         4. **Bootstrap creates variants** → Different pre-configured versions for different use cases (login, registration, payment, etc.)
